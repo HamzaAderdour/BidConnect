@@ -1,12 +1,13 @@
 {
   "title_en": "BidConnect — Public Tender Architecture Case Study",
   "title_fr": "BidConnect — Étude de cas d’architecture des marchés publics",
-  "category": "academic",
+  "category": "personal",
   "domain": "Software Architecture & Applied AI",
   "metrics": [
     "Spring Boot + Angular",
     "Kafka event-driven workflows",
     "Qdrant RAG-assisted evaluation"
   ],
-  "featured_order": 4
+  "featured_order": 4,
+  "display_title": "BidConnect — Public Tender Architecture Case Study"
 }
