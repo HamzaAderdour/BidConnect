@@ -9,5 +9,6 @@
     "Qdrant RAG-assisted evaluation"
   ],
   "featured_order": 4,
-  "display_title": "BidConnect — Public Tender Architecture Case Study"
+  "display_title": "BidConnect — Public Tender Architecture Case Study",
+  "cover_image": "assets/cover.jpg"
 }
