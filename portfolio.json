@@ -10,5 +10,7 @@
   ],
   "featured_order": 4,
   "display_title": "BidConnect — Public Tender Architecture Case Study",
-  "cover_image": "assets/cover.jpg"
+  "cover_image": "assets/cover.jpg",
+  "domain_fr": "Microservices & RAG",
+  "summary_fr": "Plateforme de gestion d’appels d’offres publics en microservices Spring Boot (Kafka, RabbitMQ, Qdrant RAG) et frontend Angular."
 }
